@@ -1,0 +1,42 @@
+# Composer
+/vendor/
+composer.phar
+
+# Node
+node_modules/
+
+# IDE / editor
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / cache / temp / build
+*.log
+*.cache
+.cache/
+tmp/
+*.zip
+dist/
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_ed25519*
+
+# Local development & throwaway artifacts
+/dev/
+test_*.php
+test-*.php
+*-test.php
+*.sql
+BUILD_ID.txt
+full_project_code*.txt
+project_code*.txt
+project_structure*.txt

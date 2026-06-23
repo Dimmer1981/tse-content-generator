@@ -1,0 +1,41 @@
+{
+  "name": "dmitry-duyunov/tse-content-generator",
+  "description": "Autonomous SEO content generation system for WordPress, built on an idempotent FSM pipeline with Action Scheduler and Mistral AI.",
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "keywords": ["wordpress", "wordpress-plugin", "seo", "content-generation", "state-machine", "action-scheduler", "mistral", "llm"],
+  "homepage": "https://github.com/Dimmer1981/tse-content-generator",
+  "authors": [
+    {
+      "name": "Dmitry Duyunov",
+      "homepage": "https://www.linkedin.com/in/dmitry-duyunov",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/Dimmer1981/tse-content-generator/issues",
+    "source": "https://github.com/Dimmer1981/tse-content-generator"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TSE\\ContentGenerator\\": "src/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  },
+  "require-dev": {
+    "php-stubs/wordpress-stubs": "^6.9",
+    "phpstan/phpstan": "^2.1",
+    "squizlabs/php_codesniffer": "^3.13",
+    "wp-coding-standards/wpcs": "^3.3"
+  }
+}

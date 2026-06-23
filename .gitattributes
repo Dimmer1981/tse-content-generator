@@ -1,0 +1,12 @@
+# Exclude development-only files from `git archive` (installable plugin ZIP)
+/.gitattributes     export-ignore
+/.gitignore         export-ignore
+/.github/           export-ignore
+/phpstan.neon       export-ignore
+/cloudflare-worker/ export-ignore
+/README.md          export-ignore
+
+# Line ending normalization
+*.php text eol=lf
+*.js  text eol=lf
+*.md  text eol=lf
